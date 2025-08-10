@@ -1,0 +1,22 @@
+.TaskCompletionSection {
+  width: 375px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.TaskCompletionContent {
+  width: 80%;
+
+  display: flex;
+  flex-direction: column;
+}
+.TaskCompletionContent h2 {
+  font-size: 21px;
+  text-align: start;
+}
+.CompletionRemainingContent {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
